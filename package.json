@@ -1,0 +1,22 @@
+{
+  "name": "wildlense-rangeeli-game",
+  "version": "1.0.0",
+  "description": "A bike racing game built with PixiJS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "pixijs",
+    "game",
+    "bike",
+    "racing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pixi.js": "^7.3.2"
+  }
+}
